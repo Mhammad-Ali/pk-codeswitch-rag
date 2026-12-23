@@ -1,0 +1,8 @@
+HighLevel Subscription Plans & Features | GoHighLevel
+Source: https://www.gohighlevel.com/pricing-plan (excerpt)
+
+Starter — $97/month. Start a 14 Day Free Trial. Get started with our affordable starter plan for essential features and seamless functionality. Unlimited Contacts & Users. Up To Three Sub-Accounts. Features include: Affiliate Manager, Ads Reporting, App Marketplace, API Access, Blogging, Call Reporting, Conversation AI, Courses & Memberships, Communities, CRM, Email Builder, Facebook, Instagram, GMB & TikTok, Forms & Surveys, Funnel Templates, Invoices & Estimates, Live Chat, Online Scheduling, Opportunities & Pipelines, Payments, Reputation Management, Reporting, Review Requests, Snapshots, Social Media Scheduler, Website & Funnel Builder, WhatsApp, WordPress Hosting & Reselling, Workflow Builder, Greylabel Mobile App. Whitelabel Mobile App ($497/month add on).
+Unlimited — $297/month. Start a 14 Day Free Trial. Unlimited Contacts & Users. Unlimited Sub-Accounts. Everything in Starter+, Unlimited Sub-Accounts, Branded Desktop App, Phone & Email Rebilling without Markup.
+Founder — $497/month. Start a 14 Day Free Trial. Take your business to the next level with our pro plan. Unlimited Contacts & Users. Unlimited Sub-Accounts. Unlimited SaaS Accounts. Everything in Unlimited+, SaaS Mode, Email/Phone/Text/AI Rebilling with Markup, Agent Reporting, Rollup Report Scheduler, Own Template Builder, Customizable Dashboard and Multiple Dashboards, Advanced API Access, Custom Objects.
+Save 17% with Annual Plans.
+Basic vs Advanced API Access: Basic API is available on Starter & Unlimited ($97/month & $297/month respectively). Advanced API is only available on Founder ($497/month).
