@@ -1,0 +1,8 @@
+{
+  "model": "gemini-2.5-flash",
+  "temperature": 0.7,
+  "prompt": "You are helping build a research dataset. Rewrite the following question the way a young Pakistani freelancer or agency owner would type it in a WhatsApp community group, using code-switched Roman Urdu and English (Urdu written in Latin letters, mixed with English words). Keep the meaning exactly the same; do not add or remove information. Return only the rewritten question, nothing else.\n\nQuestion: {q}",
+  "input_column": "question_english",
+  "n": 53,
+  "generated_at": "2026-12-23T13:41:39.708681+00:00"
+}
