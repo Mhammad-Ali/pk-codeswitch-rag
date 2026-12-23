@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+corpus/raw/
+.env
+.DS_Store
