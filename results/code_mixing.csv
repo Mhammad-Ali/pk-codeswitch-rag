@@ -1,0 +1,4 @@
+condition,n,pct_questions_with_urdu,mean_urdu_token_share,mean_CMI,mean_tokens
+question_real,53,26.4,7.3,7.3,32.8
+question_synthetic,53,100.0,43.0,39.5,40.1
+question_english,53,1.9,0.0,0.0,32.9
