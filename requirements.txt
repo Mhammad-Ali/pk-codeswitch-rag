@@ -2,3 +2,5 @@ requests>=2.31
 trafilatura>=1.12
 pypdf>=4.0
 pandas>=2.2
+rank-bm25>=0.2.2
+sentence-transformers>=3.0

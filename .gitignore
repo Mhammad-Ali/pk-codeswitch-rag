@@ -3,3 +3,6 @@ __pycache__/
 corpus/raw/
 .env
 .DS_Store
+corpus/docs.jsonl
+corpus/passages.jsonl
+corpus/fetch_log.csv
