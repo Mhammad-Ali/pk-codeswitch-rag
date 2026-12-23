@@ -1,0 +1,28 @@
+Verifications on your LinkedIn profile | LinkedIn Help
+Source: https://www.linkedin.com/help/linkedin/answer/a1359065/ (excerpt)
+
+Verified information on your profile helps you signal authenticity and build trust through a verification badge, giving others more confidence to connect and interact with you. Our data shows that verified members naturally see 60% more profile views and 50% more engagement on average.
+Currently, you can verify your: Identity, Workplace, Educational institution.
+
+Verification badge
+A verification badge is an icon that appears next to your name on your LinkedIn profile page. Your verification badge helps you signal authenticity and build trust, giving others more confidence to connect with you. If a user clicks on your verification badge, they can learn more about your active verifications.
+Currently, LinkedIn supports several forms of verification. Each form of verification has its own eligibility and availability criteria.
+
+Identity verification
+An identity verification means that a member's government-issued ID was verified by one of LinkedIn's verification partners. Currently, identity verification is limited to select geographies. We may expand identity verification globally and add more verification partners in the future.
+In the U.S., Canada, and Mexico: Identity verification is performed by CLEAR, a third-party identity verification service. It's available for those with a valid government-issued ID and a personal phone number registered in either the U.S., Canada, or Mexico.
+In India: Identity verification is available to members with DigiLocker credentials that meet certain other requirements.
+In many additional countries: Identity verification is performed by Persona, a third-party identity verification service. It's available for those with a valid NFC-enabled passport.
+LinkedIn members have the option to verify their identity by uploading a government ID and/or taking a live selfie using services provided by the above trusted partners. These trusted partners (and their authorized processors) have sole access to such data and it is deleted according to the applicable trusted partner's privacy policy.
+
+Workplace verification
+A workplace verification means that a member has confirmed their association with the specific company using their work email, Microsoft Entra Verified ID, a LinkedIn Learning license provided by their company, or an active LinkedIn Recruiter license provided by their company.
+Via work email: You can verify your workplace by providing your current company email address and confirming it through a code sent to that email. Currently, this method of verification is eligible to limited companies.
+
+Educational institution verification with a LinkedIn Learning License
+An education verification means the individual's association with an educational institution has been verified using a supported LinkedIn Learning license provided by that institution.
+
+Verification details
+Verifications are optional and are not required to complete your profile. Verifications and adding a verification to your profile is available with no additional cost. You can remove verifications from your profile at any time.
+The information used for verification (i.e. the email address, information on your ID card, or the workplace credential) is only used to verify specific information and will not be visible to anyone. The issuing country of your ID may be visible on your profile.
+A verification may be removed if your organization changes the approved email domains for workplace verification with work email. If you change your name, you may have to re-verify to keep your verification visible on your profile. When you verify your identity, workplace, or educational institution, the name you use must match the name on your LinkedIn profile.

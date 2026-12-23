@@ -1,0 +1,32 @@
+Can I get USD account details? | Wise Help Centre
+Source: https://wise.com/help/articles/2810318/can-i-get-usd-account-details
+
+You can get USD account details for your personal or Wise Business account if your address is in a country where you can open a currency.
+
+What are some restrictions?
+Unavailable countries
+You can't get USD account details if your address is in:
+Afghanistan
+Bangladesh, Belarus, Burundi
+Cameroon, Central African Republic, Chad, Congo (Republic of), Congo (Democratic Republic of the), Cuba
+Eritrea
+Guinea-Bissau
+Iran, Iraq
+Libya
+Myanmar
+Nevada, Nigeria, North Korea
+Pakistan
+Russia
+Serbia, Somalia, South Sudan, Sri Lanka, Sudan, Syria
+Türkiye
+United Arab Emirates, Ukraine
+Venezuela
+Yemen
+Restrictions for Wise Business accounts
+You can't get USD account details if:
+your US business has an address in Bangladesh, Cameroon, China, Nigeria, and Pakistan.
+your personal profile has an address in Bangladesh, Cameroon, China, Nigeria, Pakistan, and Ukraine.
+
+Why am I being asked for more verification details?
+We know you provide information to us when you join Wise, but sometimes we need to ask for up-to-date info about your identity.
+We may ask for this to comply with our regulatory requirements. If you receive an email from us about this, just follow the instructions to continue using your Wise account as normal.

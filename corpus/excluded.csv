@@ -1,0 +1,8 @@
+url,topic,source_kind,reason
+https://www.sbp.org.pk/assets/documents/press-release/Pr-06-Aug-2022.pdf,payments_banking,official,server error 503 in browser and robots.txt disallows scripts
+https://www.sbp.org.pk/fe_manual/pdf/2018/Chapter-10.pdf,payments_banking,official,server error 503 in browser and robots.txt disallows scripts
+https://payoneer.com/resources/payoneer-onboarding-ebook,payments_banking,official,"dead link, redirects to resources index"
+https://www.brecorder.com/news/40187354,company_legal_tax,news,Cloudflare challenge blocks browser and script
+https://www.brecorder.com/news/amp/40425313,company_legal_tax,news,Cloudflare challenge blocks browser and script
+https://app.techdestination.com/how-to-register-freelancers,company_legal_tax,official,site unreachable (connection fails)
+https://www.namecheap.com/support/knowledgebase/article.aspx/254/36/us-domain-registration-requirements/,company_legal_tax,official,under 80 words of content

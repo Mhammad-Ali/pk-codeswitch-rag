@@ -1,0 +1,24 @@
+Verify your identity to recover account access | LinkedIn Help
+Source: https://www.linkedin.com/help/learning/answer/a1342692
+
+Recover your account using a government issued ID
+If you can't recover or access your account or if your account has been restricted, follow the guidance below to learn how to regain access to your account by verifying your identity through Persona, LinkedIn's identity verification provider. To protect your account, we need to verify your identity and confirm that you're the rightful account owner before restoring access.
+To verify your identity, Persona will ask you to upload a digital ID or a clear photo of your valid government issued ID card, driver's license, or passport. In some instances, Persona may ask you to take a photo of yourself to verify that your face matches your ID portrait. If you do not want to submit your government issued ID card or a photo of yourself, see "Other ways to recover your account" below for alternative forms of verification accepted by LinkedIn.
+Although you'll access Persona's verification process through the LinkedIn app, Persona will be collecting the personal data required to verify your identity and such collection is done pursuant to Persona's policies. Persona only shares information about you with LinkedIn if you consent to the sharing. Persona will ask for your permission to send the following data to LinkedIn: Verification result; Full name; Year of birth; City, state/province, country; ID type and issuer; Redacted copy of ID, with only the full name and face portrait being visible.
+LinkedIn doesn't receive your biometric data or numbers, expiry dates, or issue dates associated with your ID. LinkedIn processes this data for the purpose of account recovery and retains it only while your account issues are being resolved. They're generally permanently deleted within 14 days of submission. We may retain non-identifying data about your ID for fraud prevention purposes.
+
+How to verify your identity with Persona
+To verify your ID through Persona, you'll need access to a smartphone to take a photo of your ID. To regain access to your account quickly, you'll need to ensure that you take a clear and unobstructed photo of a valid and unexpired government issued ID, driver's license, or passport. Be sure that all parts of your ID are clear and legible.
+To verify your identity, complete these steps:
+Follow the prompts during the log in process.
+If you are using a desktop computer to verify your identity to recover access to your account, use your phone to scan the QR code displayed on the screen and continue the verification process. If you started the process on a mobile device, you won't be asked to scan a QR code.
+Select the country that issued your government ID.
+Agree to Persona's Identity Service Terms of Use and Persona's Privacy Policy.
+You may be prompted by your mobile device to enable camera access. This permission is required to complete your identity verification.
+If prompted, take a photo of yourself.
+Select your government ID type.
+Take a clear photo of your valid government-issued ID card, driver's license, or passport. Accepted documents may vary by country. Note: Documents such as library or school ID cards cannot be used for verification.
+Persona will ask for your permission before sharing information with LinkedIn. Click Yes, share to share the verification and certain related information with LinkedIn.
+
+Other ways to recover your account
+Through an Affidavit of Identity: If you are located in Canada, the EU or the UK, you may use an alternative verification method by printing the Affidavit of Identity and signing it before a Notary Public. Once notarized, this form can be scanned and attached in your support case.
