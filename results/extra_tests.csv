@@ -1,0 +1,15 @@
+test,metric,diff,ci95_low,ci95_high,p_value,p_holm
+bge-m3 vs bm25 on real,R@5,0.189,0.075,0.302,0.0012,0.0144
+bge-m3 vs bm25 on real,MRR,0.164,0.053,0.277,0.0038,0.0418
+bge-m3: real -> synthetic (all),R@5,-0.094,-0.17,-0.019,0.0102,0.102
+bge-m3 vs bm25 on synthetic,MRR,0.088,-0.002,0.179,0.0552,0.4968
+e5: real -> synthetic (all),R@5,-0.057,-0.132,0.0,0.091,0.728
+bm25: real -> synthetic (all),R@5,0.094,-0.019,0.208,0.161,1.0
+e5: real -> synthetic (all),MRR,-0.046,-0.112,0.021,0.1702,1.0
+bge-m3: real -> English (code-switched),MRR,0.056,0.0,0.151,0.213,1.0
+bm25: real -> synthetic (all),MRR,0.041,-0.034,0.117,0.282,1.0
+bge-m3: real -> synthetic (all),MRR,-0.035,-0.106,0.033,0.3236,1.0
+bge-m3: real -> English (code-switched),R@5,0.077,0.0,0.231,0.7102,1.0
+bge-m3 vs bm25 on synthetic,R@5,0.0,-0.094,0.094,1.0,1.0
+gap (bge-m3 - bm25): real minus synthetic,R@5,0.189,0.057,0.321,0.0046,
+gap (bge-m3 - bm25): real minus synthetic,MRR,0.076,-0.021,0.177,0.1294,
